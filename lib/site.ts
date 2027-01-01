@@ -23,3 +23,5 @@ export function demoSite(name: string, kind: Kind, about: string, accent: string
     { type: "contact", title: "Get in touch", body: "Add your email, phone and address here." },
   ] };
 }
+
+export const accents = { Indigo: "#2f35e8", Black: "#000000", Forest: "#14532d", Plum: "#6b1d5c" };
