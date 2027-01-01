@@ -4,7 +4,6 @@ const pages: Record<string, [string, string]> = {
   register: ["Register", "Accounts are not built yet. They need the database."],
   dashboard: ["Dashboard", "Your websites will appear here once accounts exist."],
   marketplace: ["Marketplace", "No products are on sale yet."],
-  checkout: ["Checkout", "Payments are switched off. Do not send money for anything here."],
   admin: ["Admin", "The admin area is not built yet."],
   contact: ["Contact", "A contact address has not been added yet."],
   privacy: ["Privacy Policy", "Not written yet. It is required before public launch."],
