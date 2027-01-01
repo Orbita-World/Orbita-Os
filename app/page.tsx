@@ -8,7 +8,7 @@ export default function Home() {
         <label>What is your website for?<textarea className="field" name="about" rows={3} maxLength={500} required /></label>
         <button className="mt-3 rounded-full bg-[var(--orbit)] px-6 py-3 font-semibold text-[var(--bg)]">Preview my idea</button>
       </form>
-      <p className="mt-4 text-[var(--muted)]">Demo mode: fixed templates, no AI yet.</p>
+      <p className="mt-4 text-[var(--muted)]">Next, tap Generate with AI in the builder.</p>
       <p className="mt-10"><Link className="underline" href="/templates">Or start from a template</Link></p>
     </main>
   );

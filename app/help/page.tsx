@@ -1,5 +1,5 @@
 const faq = [
-  ["Is this using AI?", "Not yet. The preview fills a fixed template."],
+  ["Is this using AI?", "Yes, after you add an AI key and tap Generate with AI. Before that it is a fixed template."],
   ["Is my work saved?", "No. Refreshing the page clears it. Saving arrives with accounts."],
   ["Can I publish or pay?", "Not yet. Publishing and payments are still to be built."],
 ];

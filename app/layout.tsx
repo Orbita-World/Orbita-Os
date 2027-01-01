@@ -16,7 +16,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <Link href="/builder">Builder</Link><Link href="/templates">Templates</Link><Link href="/pricing">Pricing</Link>
         </header>
         {children}
-        <footer className="mx-auto flex max-w-6xl gap-5 px-5 py-8 text-[var(--muted)]"><Link href="/help">Help</Link><Link href="/about">About</Link></footer>
+        <footer className="mx-auto flex max-w-6xl flex-wrap gap-5 px-5 py-8 text-[var(--muted)]"><Link href="/help">Help</Link><Link href="/about">About</Link>{["marketplace","login","register","dashboard","contact","privacy","terms"].map((p) => <Link key={p} href={`/${p}`} className="capitalize">{p}</Link>)}</footer>
       </body>
     </html>
   );

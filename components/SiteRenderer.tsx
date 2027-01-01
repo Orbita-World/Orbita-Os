@@ -5,8 +5,8 @@ export default function SiteRenderer({ site }: { site: Site }) {
       <header className="flex justify-between gap-4 px-6 py-4 border-b border-neutral-200">
         <strong>{site.name}</strong><a href="#contact">Contact</a>
       </header>
-      {site.sections.map((s) => (
-        <section key={s.type} id={s.type} className={s.type === "hero" ? "px-6 py-16 text-white" : "px-6 py-10"}
+      {site.sections.map((s, i) => (
+        <section key={i} id={s.type} className={s.type === "hero" ? "px-6 py-16 text-white" : "px-6 py-10"}
           style={s.type === "hero" ? { background: site.accent } : undefined}>
           <h2 className={s.type === "hero" ? "text-4xl font-extrabold" : "text-2xl font-semibold"}>{s.title}</h2>
           {s.type === "cards"
