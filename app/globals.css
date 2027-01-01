@@ -1,0 +1,6 @@
+@import "tailwindcss";
+:root { color-scheme: light dark; --bg:#fbfbfd; --panel:#fff; --ink:#10121c; --muted:#5b6072; --line:#e3e5ec; --orbit:#2f35e8; }
+@media (prefers-color-scheme: dark) { :root { --bg:#000; --panel:#101116; --ink:#f2f3f7; --muted:#a2a7b8; --line:#272a35; --orbit:#8b90ff; } }
+body { background:var(--bg); color:var(--ink); font-family:Manrope,-apple-system,system-ui,sans-serif; }
+.field { width:100%; margin-top:6px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:var(--panel); font-size:16px; }
+:focus-visible { outline:2px solid var(--orbit); outline-offset:2px; }
